@@ -4,44 +4,201 @@
     box-sizing: border-box;
 }
 
-body {
-    font-family: Arial, Helvetica, sans-serif;
-}
-
 nav {
     display: flex;
+    flex-direction: row;
     justify-content: space-between;
     align-items: center;
+    border-bottom: 1px solid #ccc;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
 }
 
 nav img {
     width: 100px;
+    height: 50px;
+    margin-right: 10px;
 }
 
-nav div ul {
+section {
+    height: 100vh;
+    width: 100%;
+    /* background-color: red; */
+    border-bottom: 1px solid #ccc;
     display: flex;
-    list-style: none;
+    align-items: center;
 }
 
-nav div ul li {
-    margin: 0 10px;
+section .main {
+    /* background-color: #f0f0f0; */
+    width: 1300px;
+    padding: 20px;
+    margin: 50px auto;
+    gap: 50px;
+    /* border: 2px solid #ccc; */
 }
 
-nav div ul li a {
-    text-decoration: none;
-    color: black;
-    font-weight: 400;
-    font-size: 12px;
+.flex {
+    display: flex;
+}
+
+.row {
+    flex-direction: row;
+}
+
+.column {
+    flex-direction: column;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.w-50 {
+    width: 50%;
+}
+
+.buttons {
+    display: flex;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.btn {
     padding: 10px 20px;
+    color: #000;
+    text-decoration: none;
     border-radius: 5px;
+    background-color: #b9b1b1b6;
 }
 
-nav div ul li a:hover {
-    background-color: blue;
-    color: white;
+.btn-primary {
+    background-color: #f0f0f0;
+    color: #000;
 }
 
-nav div ul li a.active {
-    background-color: blue;
-    color: white;
+.btn-secondary {
+    background-color: #7c3e3e;
+    color: #000;
+}
+
+.badge {
+    padding: 5px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+.badge-primary {
+    background-color: #391c1c20;
+    color: #7c3e3e;
+    border: 2px solid #7c3e3e;
+}
+
+.badge-secondary {
+    background-color: rgba(14, 14, 14, 0.149);
+    color: rgb(14, 14, 14);
+    border: 2px solid rgb(14, 14, 14);
+}
+
+.badge-info {
+    background-color: rgba(255, 166, 0, 0.274);
+    color: orange;
+    border: 2px solid orange;
+}
+
+.btn-first {
+    background-color: rgba(231, 151, 71, 0.711);
+    color: rgba(30, 30, 28, 0.43);
+    border: 2px solid rgba(255, 255, 0, 0.435)
+}
+
+.badge-town {
+    background-color: rgba(210, 105, 30, 0.41);
+    color: rgba(30, 30, 28, 0.43);
+    border: 2px chocolate;
+}
+
+.badge-confidence {
+    background-color: rgba(42, 7, 124, 0.52);
+    color: rgba(30, 30, 28, 0.43);
+    border: rgba(2, 52, 52, 0.083);
+
+}
+
+.bg-img {
+    position: relative;
+    background-image: url(./images/image6.avif);
+    background-size: cover;
+    background-position: center;
+    background-color: #3a3636;
+}
+
+section h1 {
+    font-size: 2rem;
+    margin-bottom: 80px;
+    color: chocolate;
+    margin: 10px auto
+}
+
+.badge-primary {
+    text-transform: uppercase;
+    color: orange
+}
+
+.last {
+    margin-bottom: 20px;
+
+}
+
+.mission,
+.vision,
+.Approach {
+    margin-bottom: 20px;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.mission {
+    border-left: 5px solid rgba(255, 255, 0, 0.784);
+}
+
+.vision {
+    border-left: 5px solid blue
+}
+
+.Approach {
+    border-left: 5px solid black;
+}
+
+.wrapper {
+    background-color: rgb(209, 206, 203);
+    margin-top: 40px;
+    padding: 20px 35px;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+
+.core-values {
+    position: relative;
+    /* width: 200px; */
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+
+}
+
+.core-value {
+    background-color: white;
+    border: 2px solid rgb(178, 175, 175);
+    border-radius: 10px;
+    padding: 20px;
+
 }
