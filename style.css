@@ -203,16 +203,28 @@ section h1 {
 }
 
 .third-section {
+    padding: 3px 15px;
     color: orange;
-    border: 2px solid rgb(148, 103, 19);
+    border: 1px solid rgb(148, 103, 19);
     background-color: rgb(97, 53, 10);
     border-radius: 10px;
+    width: fit-content;
+    text-align: center;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
 }
 
+
 .choose {
-    background-color: rgb(71, 68, 68);
     flex-direction: column;
     border-radius: 10px;
+    margin: 0 auto;
+    width: 500px;
+    text-align: center;
+    margin-bottom: 70px;
 }
 
 .all {
@@ -225,6 +237,10 @@ section h1 {
     border-left: 20px;
 }
 
+.bg-grey {
+    background-color: grey;
+}
+
 .update {
     position: relative;
     display: grid;
@@ -232,8 +248,9 @@ section h1 {
     gap: 20px;
     width: 1200px;
     margin: 0 auto;
-
 }
+
+
 
 section h4 {
     color: rgb(168, 164, 164);
@@ -253,4 +270,18 @@ section h4 {
     display: flex;
     flex-direction: column;
     gap: 10px;
+}
+
+@media(width < 960px) {
+    .update {
+        width: 100%;
+        padding: 0 10px;
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .icon {
+        position: relative;
+        width: 100%;
+    }
 }
